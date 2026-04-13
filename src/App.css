@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f2f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.phone-frame {
+  width: 390px;
+  min-height: 844px;
+  background: #f2f4f6;
+  border-radius: 30px;
+  padding: 16px;
+  position: relative;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #555;
+}
+
+.header-icons {
+  display: flex;
+  gap: 12px;
+  font-size: 20px;
+}
+
+.main {
+  padding-bottom: 90px;
+}
+
+.bank-title-box {
+  background: white;
+  border-radius: 20px;
+  padding: 18px 28px;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.account-row,
+.spending-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.account-row:last-child,
+.spending-row:last-child {
+  margin-bottom: 0;
+}
+
+.account-card {
+  text-align: left;
+}
+
+.account-row > div {
+  text-align: left;
+}
+
+.sub-text {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+h3 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+button {
+  background: #f1f3f5;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.light-btn {
+  background: #e8f1ff;
+  color: #4a7cff;
+}
+
+.rate {
+  color: #ff5a7a;
+  font-size: 22px;
+  margin-left: 8px;
+}
+
+.account-footer {
+  border-top: 1px solid #eee;
+  padding-top: 14px;
+  text-align: center;
+  color: #666;
+  font-size: 15px;
+}
+
+.divider {
+  height: 1px;
+  background: #eee;
+  margin: 16px 0;
+}
+
+.credit-header {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.credit-menu {
+  display: flex;
+  justify-content: space-around;
+  color: #444;
+  font-weight: 600;
+}
+
+.bottom-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  border-top: 1px solid #e5e5e5;
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 0;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
